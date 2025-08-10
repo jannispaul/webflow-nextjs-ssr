@@ -1,0 +1,12 @@
+[
+  {
+    "slug": "product-01",
+    "title": "First Product",
+    "description": "This is the description for the first product."
+  },
+  {
+    "slug": "product-02",
+    "title": "Second Product",
+    "description": "Description for the second product."
+  }
+]
